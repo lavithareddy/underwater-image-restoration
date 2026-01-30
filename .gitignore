@@ -1,0 +1,15 @@
+*.docx
+*.7z
+__pycache__/
+.env
+# ML model files
+*.ckpt*
+*.pb
+*.caffemodel
+*.h5
+
+# Videos
+*.mp4
+
+# Large data
+model/

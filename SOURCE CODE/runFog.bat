@@ -1,0 +1,2 @@
+python FogRemoval.py
+pause
